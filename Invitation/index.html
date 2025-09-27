@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashok ❤️ Harini Invitation</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #000;
+    }
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      cursor: pointer;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      transition: transform 0.3s ease-in-out;
+    }
+    img:hover {
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body>
+  <img id="inviteImage" src="cover.jpg" alt="Invitation">
+
+  <script>
+    const inviteImage = document.getElementById("inviteImage");
+    let isCover = true;
+
+    inviteImage.addEventListener("click", () => {
+      if (isCover) {
+        inviteImage.src = "invite.jpg"; // second image
+        isCover = false;
+      } else {
+        inviteImage.src = "cover.jpg"; // back to first image
+        isCover = true;
+      }
+    });
+  </script>
+</body>
+</html>
